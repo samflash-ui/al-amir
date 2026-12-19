@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأمير تك | ألعاب ولابتوبات وصيانة</title>
+<meta name="description" content="متجر الأمير تك في دمشق: ألعاب PC وPlayStation ولابتوبات وأجهزة وصيانة. تصفّح واطلب مباشرة عبر واتساب.">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/" aria-label="الأمير تك"><img src="assets/img/logo.png" alt="شعار الأمير تك"></a>
+  <nav class="nav" aria-label="الأقسام">
+    <a href="#/" data-nav="home">الألعاب</a>
+    <a href="#/shop" data-nav="shop">الأجهزة والإكسسوارات</a>
+    <a href="#/laptops" data-nav="laptops">اللابتوبات</a>
+    <a href="#/offers" data-nav="offers">العروض</a>
+    <a href="#/services" data-nav="services">الصيانة والخدمات</a>
+    <a href="#/contact" data-nav="contact">اتصل بنا</a>
+  </nav>
+  <label class="search"><span class="sr">ابحث عن لعبة</span>
+    <input id="q" type="search" placeholder="ابحث عن لعبة أو منتج…" autocomplete="off"></label>
+  <a class="cartbtn" id="acct" href="#/account" data-nav="account">دخول</a>
+  <a class="cartbtn" href="#/cart" data-nav="cart" aria-label="السلة">السلة <span id="count">0</span></a>
+</header>
+
+<main id="view"></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer id="foot"></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/db.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
